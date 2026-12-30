@@ -1,9 +1,15 @@
 # Publicar no catálogo de Extensões do IngeTrazo
 
-> **Status: v1.0.0 pronta para publicação.** O artefato
-> (`dist/igz_project_to_face-1.0.0.zip`), a ficha do catálogo e a captura estão
-> prontos; falta a Release no GitHub e o pull request no repositório do
-> catálogo. Este guia descreve exatamente esses passos.
+> **Status: v1.0.0 publicada.** A Release
+> [`v1.0.0`](https://github.com/em-rezende/Ingetrazo-igz-project-to-face/releases/tag/v1.0.0)
+> está no GitHub com o asset `igz_project_to_face-1.0.0.zip` (sha256
+> `405a03e79dd6493da12c5f784844b0791b3a51ec689a4983045128780a141a41`, igual ao
+> da ficha) e o pull request
+> [#714](https://github.com/ingelibre/ingetrazo-extensions/pull/714) foi aberto
+> no repositório do catálogo — a verificação automática passou. A extensão
+> aparece como «Comunidade» até um mantenedor ler o código do blob baixado.
+> Este guia descreve os passos que foram seguidos e, na prática, como publicar
+> cada atualização.
 
 Este documento (PT) e a seção em inglês mais abaixo descrevem como publicar
 esta extensão no catálogo <https://github.com/ingelibre/ingetrazo-extensions>
@@ -115,9 +121,15 @@ Pré-requisitos atendidos: repositório público, licença livre
 
 # Publishing to the IngeTrazo extension catalog (EN)
 
-> **Status: v1.0.0 ready to publish.** The artifact
-> (`dist/igz_project_to_face-1.0.0.zip`), the catalog entry and the screenshot
-> are in place; the GitHub Release and the pull request are the two steps left.
+> **Status: v1.0.0 published.** The
+> [`v1.0.0`](https://github.com/em-rezende/Ingetrazo-igz-project-to-face/releases/tag/v1.0.0)
+> Release is on GitHub with the `igz_project_to_face-1.0.0.zip` asset (sha256
+> `405a03e79dd6493da12c5f784844b0791b3a51ec689a4983045128780a141a41`, the one in
+> the entry) and pull request
+> [#714](https://github.com/ingelibre/ingetrazo-extensions/pull/714) is open in
+> the catalog repository — the automatic check passed. The extension shows as
+> «Community» until a maintainer reads the downloaded file. This guide covers
+> the steps that were taken and, in practice, how to publish each update.
 
 Everything needed is in place (code, a deterministic ZIP builder, the package
 entry with `setup(app)` and `__version__`, the catalog entry and a
