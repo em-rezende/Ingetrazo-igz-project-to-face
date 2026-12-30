@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="5.4186mm" height="5.4186mm" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 541.86 541.86"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <g id="Camada_x0020_1">
+  <polygon points="16.93,440.23 270.93,539 524.93,440.23 270.93,341.46 " fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="22.9256"/>
+  <polygon points="84.66,440.24 270.93,510.61 457.2,440.24 270.93,369.87 " fill="__ACCENT__" fill-rule="nonzero" fill-opacity="0.7"/>
+  <path d="M84.66 222.23l0 218.01m186.27 -143.51l0 213.88m186.27 -288.38l0 218.01" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-miterlimit="22.9256" stroke-dasharray="39.650000 23.790000" stroke-opacity="0.501961"/>
+  <g>
+   <polygon points="270.93,6.97 457.2,81.49 457.2,222.23 270.93,296.73 84.66,222.23 84.66,81.49 " fill="__ACCENT__" fill-rule="nonzero" fill-opacity="0.7"/>
+   <polygon points="270.93,6.97 457.2,81.49 457.2,222.23 270.93,296.73 84.66,222.23 84.66,81.49 " fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="20" stroke-linejoin="round" stroke-miterlimit="22.9256"/>
+  </g>
+  <path d="M270.93 155.99l0 140.73m-186.27 -215.23l186.27 74.5 186.27 -74.5" fill="none" fill-rule="nonzero" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-miterlimit="22.9256"/>
+ </g>
+</svg>

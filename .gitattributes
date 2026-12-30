@@ -1,0 +1,13 @@
+# Normaliza o texto para LF no repositório e em qualquer checkout, para que o
+# .zip determinístico (packaging/build_extension.py) gere os mesmos bytes no
+# Windows, Linux e macOS e o sha256 publicado possa ser reproduzido.
+* text=auto eol=lf
+
+# Binários: nunca converter
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.zip binary
+*.cdr binary
+*.rar binary
